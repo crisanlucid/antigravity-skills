@@ -1,0 +1,10 @@
+{
+  "name": "plan-mode-guard",
+  "version": "1.0.0",
+  "description": "Toggleable read-only planning mode for Google Antigravity. Intercepts /plan command and blocks file writes until explicitly disabled.",
+  "author": {
+    "name": "Lucian Crisan",
+    "url": "https://github.com/crisanlucid"
+  },
+  "license": "MIT"
+}

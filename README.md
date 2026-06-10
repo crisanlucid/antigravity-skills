@@ -27,5 +27,21 @@ native capabilities.
 1. Copy the skill folder into your Antigravity skills directory:
 
 ```bash
-
+cp -r plan-mode-guard ~/.gemini/antigravity/skills/
 ```
+
+2. Restart Antigravity or reload your workspace.
+
+3. The skill activates automatically when relevant —
+   no manual trigger needed.
+
+## Author
+
+**Lucian Crisan** — Fullstack Developer transitioning into AI Engineering.
+
+[![GitHub](https://img.shields.io/badge/GitHub-crisanlucid-black?logo=github)](https://github.com/crisanlucid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucian%20Crisan-blue?logo=linkedin)](https://linkedin.com/in/crisanlucid)
+
+## License
+
+MIT
